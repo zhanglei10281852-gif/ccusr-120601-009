@@ -1,6 +1,11 @@
 {
   "part": "suite-C14",
-  "old_station_ticket": 8124,
+  "old_station_ticket": {
+    "site": "A8",
+    "ticket": 8124,
+    "cargo": "cabinet-A18",
+    "scope": "historical only, does not identify or admit suite-C14"
+  },
   "new_local_code": "corner-hold-92",
   "loaded_shape": {
     "width_mm": [
@@ -118,5 +123,164 @@
     "station": "A8",
     "previous_voucher": 8124,
     "scope": "first sill used"
+  },
+  "carried_codes": {
+    "suite-C14": "corner-hold-92",
+    "new-box-A32": "new-bay-14"
+  },
+  "geometry_on_actual_shared_clock": {
+    "floor-edge-681": {
+      "old_route": "parallel return",
+      "supported_shape_axes_mm": [
+        [
+          -460,
+          450
+        ],
+        [
+          -395,
+          400
+        ]
+      ],
+      "endpoint_markers_mm": [
+        [
+          0,
+          0
+        ],
+        [
+          960,
+          0
+        ]
+      ],
+      "max_abs_rotation_deg": 0,
+      "contact_does_not_cover": "lateral transfer beyond return-corner",
+      "rail_error_per_edge_mm": 12
+    },
+    "floor-edge-724": {
+      "measured_at": [
+        7099,
+        7101
+      ],
+      "anchor_coords_mm": [
+        [
+          -420,
+          -350
+        ],
+        [
+          440,
+          -330
+        ],
+        [
+          10,
+          490
+        ]
+      ],
+      "local_markers_mm": [
+        [
+          90,
+          75
+        ],
+        [
+          90,
+          1035
+        ]
+      ],
+      "world_markers_mm": [
+        [
+          0,
+          0
+        ],
+        [
+          960,
+          0
+        ]
+      ],
+      "marker_error_mm": 6,
+      "rotation_error_deg": 0.3,
+      "rail_error_per_edge_mm": 10,
+      "slope_permille_bounds": [
+        8,
+        12
+      ],
+      "horizontal_acceleration_cm_s2": [
+        29,
+        44
+      ],
+      "floor_contact_duration_ms": [
+        7099,
+        7142
+      ],
+      "required_eccentricity_inside_mm": 27,
+      "previous_pose_limit_degrees": [
+        9,
+        13
+      ],
+      "new_pose_limit_degrees": [
+        2.2,
+        4.8
+      ],
+      "history": [
+        {
+          "at": 7101,
+          "support_installed": true,
+          "physical_opening_occupied_by": "side-cabinet-J33"
+        },
+        {
+          "at": 7109,
+          "physical_barrier_relocated": true,
+          "free_side_mm": [
+            845,
+            875
+          ]
+        },
+        {
+          "at": 7118,
+          "true_pose_deg": [
+            2.9,
+            4.7
+          ],
+          "physical_left_contact": "suite-C14"
+        }
+      ]
+    },
+    "next_box_load": {
+      "mass_kg": [
+        384,
+        412
+      ],
+      "shape_length_mm": [
+        690,
+        740
+      ],
+      "height_of_cg_mm": [
+        300,
+        350
+      ],
+      "own_reweigh_at": [
+        7134,
+        7138
+      ],
+      "own_real_axis_orient_deg": [
+        2,
+        4.5
+      ],
+      "support_kg_bounds": [
+        [
+          111,
+          118
+        ],
+        [
+          127,
+          139
+        ],
+        [
+          145,
+          152
+        ]
+      ],
+      "side_cabinet_not_in_this_load": true,
+      "new_bridge_still_used": true,
+      "take_load_at": 7146,
+      "new_contact_confirmed_at": 7145
+    }
   }
 }
