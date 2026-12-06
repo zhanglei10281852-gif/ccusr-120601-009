@@ -1,0 +1,125 @@
+{
+  "site": "lobby-A8",
+  "actual_stop": 113,
+  "orientation_calibration": {
+    "local_car_points_mm": [
+      [
+        11,
+        -10
+      ],
+      [
+        420,
+        50
+      ],
+      [
+        106,
+        820
+      ]
+    ],
+    "hall_world_points_mm": [
+      [
+        102,
+        52
+      ],
+      [
+        -300,
+        115
+      ],
+      [
+        21,
+        880
+      ]
+    ],
+    "drift_bound_mm": [
+      0,
+      4
+    ],
+    "proved_since": 6565,
+    "proved_until": 6630
+  },
+  "path": {
+    "actual_partition_polygon_mm": [
+      [
+        0,
+        0
+      ],
+      [
+        1250,
+        0
+      ],
+      [
+        1250,
+        1360
+      ],
+      [
+        0,
+        1360
+      ]
+    ],
+    "new_guard_width_mm": [
+      90,
+      100
+    ],
+    "door_to_turn_pose_tenths_deg": [
+      0,
+      225,
+      450,
+      775
+    ],
+    "cart_wheel_radius_mm": [
+      123,
+      127
+    ]
+  },
+  "started_before": {
+    "truck": "bench-R13",
+    "original_alternative_held": "A8-fallback",
+    "floor_local_physical_at": 6570
+  },
+  "arrived_facts": [
+    {
+      "at": 6579,
+      "receiver": "A8-hall",
+      "boot": 10,
+      "actual": false,
+      "holding_old_tag": "cabinet-A18",
+      "source": "old button"
+    },
+    {
+      "at": 6590,
+      "receiver": "A8-hall",
+      "boot": 10,
+      "actual": true,
+      "door": "open",
+      "contact": 7,
+      "stop": 113
+    },
+    {
+      "at": 6602,
+      "receiver": "A8-hall",
+      "boot": 10,
+      "kind": "independent-clear",
+      "tag": "hand-carrier-R1"
+    },
+    {
+      "at": 6619,
+      "receiver": "A8-hall",
+      "boot": 10,
+      "kind": "real-carry",
+      "tag": "bench-R13",
+      "direction": "sideways",
+      "clamped_to": "clear-frame",
+      "contact": "physical-clear",
+      "next_space_is_really_free": true
+    }
+  ],
+  "next_usable": {
+    "hall": "A8",
+    "work": "floor-remote-W4",
+    "needed_width_mm": [
+      810,
+      838
+    ],
+    "at": 6622
+  }
+}
