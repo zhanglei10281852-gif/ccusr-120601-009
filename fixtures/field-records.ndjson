@@ -1,0 +1,5 @@
+{"at": 2406, "type": "new-floor-order", "material": "case-X19", "to": "front-A8", "anticipated_ms": 2688, "target_floor": 8}
+{"at": 2425, "type": "independent-doors", "node": "lobby-A8", "local_boot": 8, "status": "mechanical-closed"}
+{"at": 2469, "type": "actual-occupancy", "asset": "lift-table-14", "material": "desk-D12", "until": 2550}
+{"at": 2479, "type": "door-cabinet-intake", "node": "A7", "material": "desk-D12", "event": "physical-take"}
+{"at": 2519, "type": "old-button-change", "serial": 14, "level": 6, "boot": 14, "physical_at": 2413}

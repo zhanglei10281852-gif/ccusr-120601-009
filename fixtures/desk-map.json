@@ -1,0 +1,32 @@
+{
+  "lobby-A": {
+    "path": "/hall-receipt",
+    "identities": [
+      "object",
+      "label"
+    ],
+    "quantities": [
+      "support_kg"
+    ],
+    "route": [
+      "lobby",
+      "A3"
+    ],
+    "interval": []
+  },
+  "lobby-B": {
+    "path": "/equipment-drop",
+    "identities": [
+      "object",
+      "label"
+    ],
+    "quantities": [
+      "support_kg"
+    ],
+    "route": [
+      "lobby",
+      "B4"
+    ],
+    "interval": []
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "old-car": {
+    "boot": 9,
+    "revision": 63,
+    "trace": "floor.bin",
+    "controls": {
+      "floor": [
+        0,
+        2,
+        3,
+        6,
+        8
+      ]
+    },
+    "initial": 0,
+    "failsafe": 0,
+    "first": "adopt-before-drop"
+  },
+  "platform": {
+    "boot": 10,
+    "revision": 64,
+    "trace": "floor.bin",
+    "controls": {
+      "slope": [
+        "home",
+        "attach-A",
+        "attach-B",
+        "parking"
+      ]
+    },
+    "initial": "home",
+    "failsafe": "home",
+    "first": "boot-before-adoption"
+  }
+}

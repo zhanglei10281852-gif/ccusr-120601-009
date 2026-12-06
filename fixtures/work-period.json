@@ -1,0 +1,40 @@
+{
+  "common_platform": "platform-R",
+  "bridge": {
+    "slot": [
+      2170,
+      2320
+    ],
+    "setup_and_transit_ms": {
+      "A": 91,
+      "B": 96
+    },
+    "single_anchor": true
+  },
+  "a": {
+    "material": "cabinet-Z7",
+    "already_in_room": "front-A3",
+    "minimum_next": "check-A3",
+    "full_next": "equipment-A6",
+    "old_claim_kg": 360,
+    "minimum_cabinet_spacing_mm": 1200
+  },
+  "b": {
+    "material": "pump-C9",
+    "already_signed_for_drop": "B-corner-3",
+    "minimum_drop": "B-corner-3",
+    "full_drop": "technician-B4",
+    "gate_width_mm": 1170,
+    "actual_cart_width_mm": 1020,
+    "stone_gate": "manual-B"
+  },
+  "level": {
+    "old_pos_sign": 1,
+    "new_pos_sign": -1,
+    "max_from_sill_mm": 5,
+    "certified_approx_s": 10
+  },
+  "left_support_offset_mm": -460,
+  "right_support_offset_mm": 460,
+  "load_limit_kg": 720
+}
