@@ -43,7 +43,7 @@
       "controller": "A8-hall",
       "boot": 9,
       "floor": 8,
-      "door_bits": 3,
+      "door_bits": 5,
       "node": "mechanical-closed-by-local-witness"
     },
     {
@@ -80,6 +80,20 @@
       388,
       417
     ],
-    "move_only_after_real_unload_of": "hand-carrier-R1"
+    "move_only_after_real_unload_of": "hand-carrier-R1",
+    "same_fresh_stop": 6575,
+    "independent_local_intake_at": 6603,
+    "local_bus_boot": 10,
+    "actual_distribution_kg": {
+      "left": [
+        184,
+        200
+      ],
+      "right": [
+        154,
+        171
+      ]
+    },
+    "shown_next_room": "A8-equipment"
   }
 }
