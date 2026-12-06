@@ -1,0 +1,87 @@
+{
+  "paper_ticket_site3": 8124,
+  "bearing_support_mm": [
+    -460,
+    0,
+    465
+  ],
+  "new_anchor_placed_at": 6823,
+  "events": [
+    {
+      "at": 6795,
+      "actual": "old object still in lobby",
+      "station": "A8",
+      "tag": "cabinet-A18",
+      "scope_taken": "first threshold"
+    },
+    {
+      "at": 6817,
+      "actual": "new support arrives at external anchor, unlatched",
+      "near": "floor-A8",
+      "otherwise_hold": "older cart"
+    },
+    {
+      "at": 6823,
+      "actual": "third-leg mechanically closed",
+      "new_boot": 12,
+      "physical_scope": "inner corner"
+    },
+    {
+      "at": [
+        6830,
+        6845
+      ],
+      "actual": "third leg steady",
+      "new_boot": 12,
+      "load_kg": [
+        56,
+        61
+      ],
+      "two_original_load_kg": [
+        [
+          237,
+          251
+        ],
+        [
+          267,
+          278
+        ]
+      ],
+      "known_stable_turn_interval": [
+        1,
+        9
+      ]
+    },
+    {
+      "at": 6855,
+      "actual": "relayed prior part out in local doorway",
+      "door_hall": "A8",
+      "tag": "cabinet-A18",
+      "old_load_kg": [
+        146,
+        151
+      ]
+    },
+    {
+      "at": 6862,
+      "actual": "lower profile exists at old counter",
+      "site": 3,
+      "same_paper_still_can_query": true
+    },
+    {
+      "at": 6901,
+      "actual": "take available next part",
+      "door_hall": "B4",
+      "tag": "suite-C14",
+      "arrival_scope": "sill-side",
+      "own_boot": 3
+    }
+  ],
+  "new_order": {
+    "needs_mechanical_narrow_aisle": "B4",
+    "max_left_kg": 310,
+    "max_total_kg": 670,
+    "not_satisfied_by": "prior-A8-cap",
+    "next_loaded_part": "suite-C14"
+  }
+}
