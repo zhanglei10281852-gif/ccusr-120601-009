@@ -1,0 +1,122 @@
+{
+  "part": "suite-C14",
+  "old_station_ticket": 8124,
+  "new_local_code": "corner-hold-92",
+  "loaded_shape": {
+    "width_mm": [
+      610,
+      675
+    ],
+    "long_edge_mm": [
+      850,
+      890
+    ],
+    "cg_max_elevation_mm": 440
+  },
+  "two_real_supports": [
+    {
+      "at": 7081,
+      "side": "B4",
+      "support_serial": "floor-edge-681",
+      "scope": "return-to-corner",
+      "actual_anchor_set": true,
+      "left_kg": [
+        155,
+        162
+      ],
+      "middle_kg": [
+        0,
+        0
+      ],
+      "right_kg": [
+        240,
+        249
+      ],
+      "current_bound_width_mm": [
+        722,
+        741
+      ]
+    },
+    {
+      "at": 7100,
+      "side": "B4",
+      "support_serial": "floor-edge-724",
+      "scope": "new-aisle",
+      "actual_anchor_set": true,
+      "left_kg": [
+        160,
+        174
+      ],
+      "middle_kg": [
+        126,
+        132
+      ],
+      "right_kg": [
+        125,
+        139
+      ],
+      "current_bound_width_mm": [
+        845,
+        875
+      ]
+    }
+  ],
+  "physical_cases": [
+    {
+      "at": 7070,
+      "local": "B4",
+      "proposal": "new-aisle",
+      "accepted_by_physical_read": false,
+      "stays_at": "return corner"
+    },
+    {
+      "at": 7111,
+      "local": "B4",
+      "event": "receive",
+      "part": "suite-C14",
+      "where": "return-corner",
+      "witness": "floor-contact"
+    },
+    {
+      "at": 7118,
+      "local": "B4",
+      "event": "moved",
+      "part": "suite-C14",
+      "arrival_type": "physical rechecked safe path",
+      "witness": "cargo-left"
+    },
+    {
+      "at": 7122,
+      "local": "B4",
+      "event": "handoff",
+      "part": "suite-C14",
+      "witness": "recipient-in"
+    },
+    {
+      "at": 7138,
+      "local": "B4",
+      "new_waiting": "new-box-A32",
+      "object_width_mm": [
+        705,
+        735
+      ],
+      "actual_available_width_mm": [
+        845,
+        875
+      ]
+    },
+    {
+      "at": 7146,
+      "local": "B4",
+      "new_waiting": "new-box-A32",
+      "event": "receive",
+      "witness": "floor-contact"
+    }
+  ],
+  "other_party_always_live": {
+    "holds": "cabinet-A18",
+    "station": "A8",
+    "previous_voucher": 8124,
+    "scope": "first sill used"
+  }
+}
