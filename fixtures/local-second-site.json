@@ -1,0 +1,85 @@
+{
+  "platform_after_stop": {
+    "room": "lobby-A8",
+    "same_stop_witness": [
+      "latch-871",
+      "hall-mark-A18"
+    ],
+    "stop_seq": 113,
+    "platform_tare_total_kg": [
+      96.4,
+      102.1
+    ],
+    "bare_support_x_mm": [
+      -460,
+      460
+    ],
+    "valid_range_when_stable_ms": [
+      6420,
+      6520
+    ]
+  },
+  "physically_read": [
+    {
+      "at": 6429,
+      "controller": "car-4",
+      "boot": 15,
+      "floor": 8,
+      "gap_mm": [
+        2,
+        4
+      ],
+      "left_kg": [
+        296,
+        301
+      ],
+      "right_kg": [
+        271,
+        277
+      ]
+    },
+    {
+      "at": 6431,
+      "controller": "A8-hall",
+      "boot": 9,
+      "floor": 8,
+      "door_bits": 3,
+      "node": "mechanical-closed-by-local-witness"
+    },
+    {
+      "at": 6435,
+      "controller": "RF tag",
+      "tag": "cabinet-A18",
+      "left_seen": "front",
+      "right_seen": "late from reverse"
+    },
+    {
+      "at": 6480,
+      "controller": "A8-hall",
+      "boot": 9,
+      "floor": 8,
+      "door_bits": 6,
+      "node": "physical-open"
+    },
+    {
+      "at": 6502,
+      "controller": "A8-drop",
+      "weight_received_kg": [
+        144,
+        152
+      ],
+      "physical_part": "hand-carrier-R1",
+      "stored": "A8-fallback"
+    }
+  ],
+  "next_candidate": {
+    "control_edge_mm": 920,
+    "supported_edge_cg_mm": 700,
+    "object_profile": "vinyl-7",
+    "tail_centre_mm": [
+      388,
+      417
+    ],
+    "move_only_after_real_unload_of": "hand-carrier-R1"
+  }
+}
