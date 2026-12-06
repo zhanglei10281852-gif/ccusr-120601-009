@@ -280,7 +280,13 @@
       "side_cabinet_not_in_this_load": true,
       "new_bridge_still_used": true,
       "take_load_at": 7146,
-      "new_contact_confirmed_at": 7145
+      "new_contact_confirmed_at": 7145,
+      "new_mechanical_latch_boot": 12,
+      "new_actual_latch_witness": "B4-foot-724-12",
+      "guaranteed_independent_latch_window_ms": [
+        7145,
+        7154
+      ]
     }
   }
 }
