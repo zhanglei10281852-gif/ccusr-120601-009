@@ -1,0 +1,123 @@
+{
+  "independent_aisles": [
+    "A8-to-R",
+    "B4-to-door"
+  ],
+  "support_fixture_fields": {
+    "seat": "floor-edge-681",
+    "polygon_mm": [
+      [
+        -500,
+        -250
+      ],
+      [
+        500,
+        -250
+      ],
+      [
+        480,
+        820
+      ],
+      [
+        -430,
+        812
+      ]
+    ],
+    "lateral_inset_needed_mm": 20,
+    "known_base_incline_rad": [
+      0.005,
+      0.01
+    ]
+  },
+  "physical_load": {
+    "item": "suite-C14",
+    "width_mm": [
+      610,
+      675
+    ],
+    "mass_kg": [
+      425,
+      458
+    ],
+    "cg_above_bridge_mm": [
+      410,
+      440
+    ],
+    "accel_local_mps2": [
+      0.2,
+      0.39
+    ]
+  },
+  "change_area": [
+    {
+      "at": 6960,
+      "door": "A8",
+      "event": "partial-reopen",
+      "plate_local_axes": [
+        12,
+        43
+      ],
+      "closed_mark_called_A8": false
+    },
+    {
+      "at": 6985,
+      "door": "B4",
+      "event": "third-support-real",
+      "bridge_boot": 7,
+      "left_kg": [
+        145,
+        158
+      ],
+      "middle_kg": [
+        117,
+        125
+      ],
+      "right_kg": [
+        188,
+        197
+      ],
+      "point_matches": "floor-edge-681"
+    },
+    {
+      "at": 7010,
+      "door": "B4",
+      "event": "contact slips off alias",
+      "possible_lateral_mm": [
+        19,
+        41
+      ],
+      "actual_tag_still_present": "suite-C14"
+    },
+    {
+      "at": 7032,
+      "door": "B4",
+      "event": "emergency-supported-short-path",
+      "physical_cargo": "suite-C14",
+      "new_tag": "corner-hold-92"
+    },
+    {
+      "at": 7075,
+      "door": "A8",
+      "event": "can keep previous valid receipt",
+      "real_holding": "cabinet-A18",
+      "current_route": "short used segment retained"
+    },
+    {
+      "at": 7122,
+      "door": "B4",
+      "event": "relayed-to-next-checked-dock",
+      "site_move": "door-B4",
+      "cargo": "suite-C14",
+      "previous_failed-slip-kept": true
+    }
+  ],
+  "final_next_request": {
+    "when": 7140,
+    "needs_real_aperture_mm": [
+      705,
+      735
+    ],
+    "local_paper_check": "door-B4 after cargo was relayed",
+    "incompatible_old_same_tag_packet_at": 7130
+  }
+}
