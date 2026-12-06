@@ -1,0 +1,95 @@
+{
+  "actual_load_mapping": {
+    "load_lbs_not_used": true,
+    "plate_unit": "kg",
+    "tare_kg": [
+      228,
+      235
+    ],
+    "support_x_mm": [
+      -460,
+      460
+    ],
+    "corporeal_load_kg": [
+      356,
+      365
+    ]
+  },
+  "common_axis_ms": {
+    "4/14": [
+      2130,
+      2134
+    ],
+    "4/15": [
+      2410,
+      2416
+    ],
+    "9/2": [
+      2200,
+      2208
+    ]
+  },
+  "sill_layout": {
+    "A3": [
+      0,
+      2400
+    ],
+    "A6": [
+      7200,
+      9600
+    ],
+    "B-corner-3": [
+      0,
+      2200
+    ],
+    "B4": [
+      2450,
+      4700
+    ]
+  },
+  "door_bits": {
+    "bolted": 1,
+    "beat_open": 2,
+    "cargo_in_footplate": 4
+  },
+  "use_bridge_at_A": {
+    "actual_latched_at": 2194,
+    "plate_clear_width_mm": 1330,
+    "edge_gap_mm": [
+      3,
+      4
+    ],
+    "A_drop": {
+      "node": "A6",
+      "material": "cabinet-Z7",
+      "in_room_at": 2289,
+      "doors_adopted": true
+    },
+    "B_min_drop": {
+      "node": "B-corner-3",
+      "material": "pump-C9",
+      "in_room_at": 2251,
+      "doors_adopted": true
+    }
+  },
+  "use_bridge_at_B": {
+    "actual_latched_at": 2191,
+    "plate_clear_width_mm": 1176,
+    "edge_gap_mm": [
+      2,
+      4
+    ],
+    "B_drop": {
+      "node": "B4",
+      "material": "pump-C9",
+      "in_room_at": 2285,
+      "doors_adopted": true
+    },
+    "A_min_drop": {
+      "node": "A3",
+      "material": "cabinet-Z7",
+      "in_room_at": 2258,
+      "doors_adopted": true
+    }
+  }
+}
